@@ -1,6 +1,6 @@
  Arduino-30-day-challenge (each day is really two days first day is doing the challenge and code, the second is learning why it works and memorizing it.)
 
-Welcome to my learning log! My goal is to complete one circuit challenge every day to build hands-on skills in embedded software, electronics, and robotics—working toward high school research internships(or just being a shadow depending on how this challenge goes).
+Welcome to my learning log! My goal is to complete one circuit challenge every day to build hands-on skills in embedded software, electronics, and robotics—working.
 WILL BE UPDATED EVERY DAY I CAN 
 🛠️ Tools & Technologies
 Language: C++  MAYBE PYTHON after I get decent at C++
@@ -13,8 +13,9 @@ Using this controller: Arduino Uno R3
 Goal: Configure digital pins and understand basic program flow.
 Main stuff : `pinMode(OUTPUT)`, `digitalWrite()`, `delay()`, `setup()` vs `loop()`.
 Outcome: Successfully programmed an LED to blink on a timed interval.
-DAY 1 CHALLENGE CODE? CIRCUIT
-https://github.com/user-attachments/assets/3f787f61-0c76-4ff2-a90b-7e3b9585bc52
+DAY 1 CHALLENGE CODE? CIRCUIT        IGNORE THE STRAY LED I WAS SCHANGING THIS AROUND AND FORGOT TO FIX IT.
+<img width="2924" height="1070" alt="image" src="https://github.com/user-attachments/assets/eed9c2a4-e3a6-46c7-b643-d93292868972" />
+
 
 
 Day 2: Pushbutton Digital Input & Conditionals
@@ -28,7 +29,8 @@ Key Concepts:
 
 
 <DAY 2 CIRCUIT CHALLENGE CODE"
-"https://github.com/user-attachments/assets/6bb756e6-9e6d-46ee-a3d7-87ca1a085a54" />
+<img width="2918" height="1085" alt="image" src="https://github.com/user-attachments/assets/0f4d32cc-05d9-4f62-a553-2cff593c89fd" />
+
 
 
 ### Day 3: Analog Input, PWM Dimming & Serial Telemetry
@@ -55,7 +57,8 @@ Putting all I learned together into one circuit---https://github.com/user-attach
 * **Outcome:** Green (4s) → Yellow (1.5s) → Red (4s) cycling indefinitely with live status reporting in the Serial Monitor.
 
 #### Circuit Layout:
-https://github.com/user-attachments/assets/08039336-8c8e-4e30-ad53-a5ae65bd6194
+<img width="2915" height="1345" alt="image" src="https://github.com/user-attachments/assets/0d30256d-123d-43b1-93ae-2aa5c850f1d6" />
+
 Second challenge: <img width="2919" height="1348" alt="image" src="https://github.com/user-attachments/assets/4237e639-9f36-41ee-9ad9-b1d0107d5baf" />
 
 
