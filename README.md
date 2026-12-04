@@ -45,7 +45,20 @@ https://github.com/user-attachments/assets/32875ce5-5a2f-4061-8f2b-743595cf912f
 Putting all I learned together into one circuit---https://github.com/user-attachments/assets/df7ed01e-e99a-4c19-87ac-f473ce3226a7
 
 ---
-### Day 4:Multi-LED Traffic Light System — Timing sequences and state machines.
+### Day 4: Multi-LED Traffic Light Sequencing & State Timing
+* **Goal:** Coordinate multiple digital outputs in a synchronized state-timing loop to simulate a real-world traffic intersection.
+* **Key Concepts:**
+  * Multi-pin management (`pinMode` and `digitalWrite` across multiple independent channels).
+  * State transitions and explicit pin clearing (ensuring previous outputs turn `LOW` before entering the next state).
+  * Variable hold-time intervals using `delay()`.
+  * Serial telemetry for real-time system state monitoring.
+* **Outcome:** Green (4s) → Yellow (1.5s) → Red (4s) cycling indefinitely with live status reporting in the Serial Monitor.
+
+#### Circuit Layout:
+https://github.com/user-attachments/assets/08039336-8c8e-4e30-ad53-a5ae65bd6194
+Second challenge: <img width="2919" height="1348" alt="image" src="https://github.com/user-attachments/assets/4237e639-9f36-41ee-9ad9-b1d0107d5baf" />
+
+
 
 ## 🎯 30-Day Engineering Roadmap
 
@@ -53,7 +66,7 @@ Putting all I learned together into one circuit---https://github.com/user-attach
 * [x] **Day 1:** Digital Output — Timed LED Blink & Hardware Structure (`pinMode`, `digitalWrite`, `delay`).
 * [x] **Day 2:** Digital Input — Pushbutton & Pull-Down Resistor Logic (`digitalRead`, `if`/`else`).
 * [x] **Day 3:** Analog Input & PWM Dimming — Potentiometer, `map()`, and Serial Telemetry.
-* [ ] **Day 4:** Multi-LED Traffic Light System — Timing sequences and state machines.
+* [x] **Day 4:** Multi-LED Traffic Light System — Timing sequences and state machines.
 * [ ] **Day 5:** Analog Light Sensing — Photoresistor (LDR) voltage divider & automatic nightlight.
 * [ ] **Day 6:** RGB LED Color Synthesis — Mixing colors using 3-channel PWM analog writes.
 * [ ] **Day 7:** Sound & Frequencies — Piezo buzzer audio generation (`tone()` & `noTone()`).
