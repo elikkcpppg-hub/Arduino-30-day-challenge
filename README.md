@@ -44,7 +44,8 @@ Key Concepts:
 
 #### Circuit Layout:
 https://github.com/user-attachments/assets/32875ce5-5a2f-4061-8f2b-743595cf912f
-Putting all I learned together into one circuit---https://github.com/user-attachments/assets/df7ed01e-e99a-4c19-87ac-f473ce3226a7
+Putting all I learned together into one circuit---<img width="2913" height="1335" alt="image" src="https://github.com/user-attachments/assets/f692452f-c6ef-44d0-b674-54316decfa36" />
+
 
 ---
 ### Day 4: Multi-LED Traffic Light Sequencing & State Timing
